@@ -187,5 +187,30 @@
     "pratique": "BEACH",
     "tournoiInterne": null,
     "ville": "MONTMEYRAN"
+  },
+  {
+    "club": {
+      "code": "60110002",
+      "lat": 43.18411,
+      "libelle": "ASS NARBONNAISE DE TENNIS",
+      "lng": 2.976055
+    },
+    "dateDebut": "2027-02-27",
+    "dateFin": "2027-03-06",
+    "distance": 86428.055,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82699626",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "BT 100 DE FEVRIER ET MARS",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "BEACH",
+    "tournoiInterne": null,
+    "ville": "NARBONNE"
   }
 ]
